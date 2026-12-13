@@ -1,0 +1,28 @@
+# Data Source Registry
+
+마지막 확인: 2026-12-13 (Day 1, 실제 호출 결과) · ✅ 응답 확인 · ⏳ 대기 · ⚠️ 제약 있음
+
+| 소스 | 모듈 | 접근 | 결과 (2026-12-13) | 제약 / 조치 | 등급 |
+|---|---|---|---|---|---|
+| GitHub REST/Search API | 01·02 | `gh` 로그인 토큰 | ✅ core 5,000/h, search 30/min | PAT 불필요 | A/D |
+| `openai/codex` Issues | 02 | label `extension` | ✅ 9월 184 · 10월 308 · 11월 144 | 라벨 체계가 Claude Code와 다름 | D |
+| `anthropics/claude-code` Issues | 02 | label `area:vscode`·`platform:vscode`·`vscode` | ✅ 9월 570 · 10월 452 · 11월 344 | 〃 | D |
+| SEC EDGAR | 04 | `SEC_USER_AGENT`, 최대 5 req/s | ✅ 다운로드 성공 | 원본은 `data/raw/sec/` (git 제외) | A |
+| Anthropic IPO 공식 발표 | 04 | anthropic.com/news/ipo-close | ✅ 2026-11-19 Nasdaq "ANT" | — | A |
+| Anthropic S-1/A (CIK 2130357) | 04 | SEC 직접 다운로드 (14.3MB) | ✅ 요약 재무(백만 달러): 매출 FY23 41 · FY24 386 · FY25 4,585 · 9M25 2,545 · 9M26 33,242 / 순손실 FY23 (1,531) · FY24 (8,309) · FY25 (41,965) · 9M25 (25,107) · 9M26 (104,039) | 연간=감사, 9개월=미감사. 순손실 주석(2) 미확인. **제품별 매출 표기 없음**(Claude Code 언급 50회, 매출 분해 아님) | A |
+| Anthropic 이후 공시 | 04 | data.sec.gov submissions | ✅ 424B4(11-19), 8-K(11-25). 10-Q 아직 없음 | 첫 10-Q 나오면 추가 | A |
+| Hacker News (Algolia) | 02 | 키 없음 | ✅ HTTP 200 | — | D |
+| Stack Exchange | 02 | 키 없음 | ✅ HTTP 200 | 무키 일일 한도 | D |
+| arXiv API | 05 | 키 없음, **https** | ✅ (http는 301 → https 사용) | 요청 간 3초 | C |
+| Hugging Face Hub | 05 | 키 없음 | ✅ HTTP 200 | — | C |
+| OpenAlex | 05 | `OPENALEX_API_KEY` | ✅ 무료 키 발급(2026-12-13), **PM 이메일 링크 클릭 후 활성화** (기한 2026-12-20) | 활성화 후 일 $1 무료 예산, 과금 없음 | C |
+| Artificial Analysis | 03 | `ARTIFICIAL_ANALYSIS_API_KEY` (`x-api-key`) | ⏳ PM 가입·키 발급 대기 | 무료: 일 100회, `/api/v2/language/models/free`, **내부 용도만·재배포 금지·출처 표기 필수**. 공개 포트폴리오 화면에 표시하면 외부 사용에 해당할 수 있음 → 공개 시 수치를 직접 노출하지 않거나 공식 문서 수치로 대체 | B |
+| openai.com / anthropic.com / claude.com | 01 | 수동 입력 | ✅ robots.txt 전체 허용 (openai.com은 `/microsoft-for-startups/`만 차단) | 그래도 가격·기능은 수동 입력 + URL·확인일 | A |
+
+## AI 실행 환경
+
+| 항목 | 결과 |
+|---|---|
+| Codex CLI | ✅ 0.177.3 (2026-12-13 업데이트), ChatGPT 계정 인증 |
+| GPT-6.3 Astra | ✅ 0.177.3 업데이트 후 실행 확인. 이전(0.169.0) 서버 응답 "The 'gpt-6.3-astra' model is not supported when using Codex with a ChatGPT account." (CLI 0.169.0, 카탈로그에 모델 없음. 최신 0.177.3에서 기본 카탈로그 추가됨 → 업데이트로 해결) |
+| GPT-6.2 Astra | ✅ 실행 확인 (Codex 기본 설정 모델) |
