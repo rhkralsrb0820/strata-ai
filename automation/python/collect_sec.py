@@ -24,7 +24,7 @@ CONCEPTS = {  # category -> us-gaap concepts in preference order
     "financial.capex": ["PaymentsToAcquirePropertyPlantAndEquipment"],
     "financial.operating_cash_flow": ["NetCashProvidedByUsedInOperatingActivities"],
 }
-S1A_URL = "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+S1A_URL = "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"  # final prospectus 424B4 (2026-11-19); same figures as S-1/A 1-3
 S1A_PERIODS = ["FY2023", "FY2024", "FY2025", "9M2025", "9M2026"]  # column order of the summary table
 
 
@@ -32,8 +32,8 @@ def facts(units, annual_years=3, quarters=8):
     """Pick annual (~1y) and quarterly (~3m) USD values; latest filing wins per period."""
     best = {}
     for f in units.get("USD", []):
-        if "start" not in f:
-            continue
+        if "start" not in f or f.get("form", "").split("/")[0] not in ("10-K", "10-Q"):
+            continue  # financial statements only (e.g. skip DEF 14A pay-vs-performance tags)
         days = (date.fromisoformat(f["end"]) - date.fromisoformat(f["start"])).days
         kind = "FY" if 350 <= days <= 380 else "Q" if 80 <= days <= 100 else None
         if not kind:
@@ -52,7 +52,7 @@ def insert(con, entity, category, period, published, value, url, layer="raw", me
                             normalized_value, unit, currency, evidence_class, layer, confidence, methodology, limitations)
         SELECT ?, ?, ?, ?, ?, ?, ?, ?, 'USD', 'USD', 'A', ?, 'high', ?, ?
         WHERE NOT EXISTS (SELECT 1 FROM record WHERE entity_id=? AND category=? AND period=?)""",
-        (entity, category, "anthropic-s1a" if entity == "co:anthropic" else "sec-edgar", url, period, published,
+        (entity, category, "anthropic-424b4" if entity == "co:anthropic" else "sec-edgar", url, period, published,
          str(value), value, layer, method, limits, entity, category, period))
 
 
@@ -95,7 +95,7 @@ def parse_s1a_row(text, label):
 
 
 def collect_anthropic(con):
-    path = RAW / "anthropic-s1a.htm"
+    path = RAW / "anthropic-424b4.htm"
     if not path.exists():
         path.write_bytes(sec.get(S1A_URL))
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", path.read_text(encoding="utf-8", errors="ignore"))))
@@ -104,8 +104,8 @@ def collect_anthropic(con):
     for category, label in (("financial.revenue", "Revenue"), ("financial.net_income", "Net loss")):
         for period, val in zip(S1A_PERIODS, parse_s1a_row(summary, label)):
             audited = period.startswith("FY")
-            n += insert(con, "co:anthropic", category, period, "2026-11", val * 1_000_000, S1A_URL,
-                   method=f"S-1/A summary consolidated statements of operations, row '{label}', USD millions",
+            n += insert(con, "co:anthropic", category, period, "2026-11-19", val * 1_000_000, S1A_URL,
+                   method=f"424B4 prospectus summary consolidated statements of operations, row '{label}', USD millions",
                    limits=("Audited annual" if audited else "Unaudited interim (9 months)")
                    + "; company-level, no product breakdown").rowcount
     return n

@@ -8,6 +8,7 @@ INSERT INTO source (id, name, url, access_method, terms_note, checked_at) VALUES
  ('sec-edgar',       'SEC EDGAR', 'https://www.sec.gov', 'download', 'Fair Access: declared UA, max 5 req/s (self-imposed)', '2026-12-13'),
  ('anthropic-ipo',   'Anthropic IPO closing announcement', 'https://www.anthropic.com/news/ipo-close', 'manual', NULL, '2026-12-13'),
  ('anthropic-s1a',   'Anthropic PBC S-1/A', 'https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm', 'download', NULL, '2026-12-13'),
+ ('anthropic-424b4', 'Anthropic PBC final prospectus (424B4)', 'https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm', 'download', 'Filed 2026-11-19; figures identical to S-1/A 2026-11-02/10/17', '2026-12-13'),
  ('openai-astra-doc','GPT-6.3 Astra (ChatGPT Learn)', 'https://learn.chatgpt.com/docs/whats-new/gpt-63-astra', 'manual', NULL, '2026-12-13');
 
 INSERT INTO entity (id, kind, name, is_ours, meta_json) VALUES

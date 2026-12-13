@@ -17,6 +17,7 @@ def test_facts_keeps_latest_filing_and_splits_annual_quarterly():
         {"start": "2024-07-01", "end": "2025-06-30", "val": 101, "filed": "2026-07-30", "form": "10-K", "accn": "b"},  # restated
         {"start": "2025-07-01", "end": "2025-09-30", "val": 30, "filed": "2025-10-30", "form": "10-Q", "accn": "c"},
         {"start": "2025-01-01", "end": "2025-09-30", "val": 80, "filed": "2025-10-30", "form": "10-Q", "accn": "d"},  # 9M: skipped
+        {"start": "2024-07-01", "end": "2025-06-30", "val": 999, "filed": "2027-01-01", "form": "DEF 14A", "accn": "f"},  # proxy: skipped
         {"end": "2025-09-30", "val": 5, "filed": "2025-10-30", "form": "10-Q", "accn": "e"},  # instant: skipped
     ]}
     out = facts(units)
