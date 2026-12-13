@@ -4,7 +4,7 @@ import { Empty, PageHeader } from "@/components/ui";
 
 // Placeholder for sections not built yet; real pages replace these routes one by one.
 export function generateStaticParams() {
-  return NAV.filter((n) => n.href !== "/" && n.href !== "/data-sources").map((n) => ({ slug: n.href.slice(1) }));
+  return NAV.filter((n) => !["/", "/data-sources", "/competitive"].includes(n.href)).map((n) => ({ slug: n.href.slice(1) }));
 }
 
 export default async function Section({ params }: PageProps<"/[slug]">) {

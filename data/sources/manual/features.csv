@@ -1,0 +1,25 @@
+key,label_ko,group,pr:codex,pr:claude-code
+vscode,VS Code 확장,사용 환경,https://learn.chatgpt.com/docs/codex/ide,https://code.claude.com/docs/en/vs-code
+jetbrains,JetBrains IDE,사용 환경,,https://code.claude.com/docs/en/jetbrains
+cli,CLI(터미널),사용 환경,https://learn.chatgpt.com/docs/codex/cli,https://code.claude.com/docs/en/cli-reference
+desktop,데스크톱 앱,사용 환경,https://learn.chatgpt.com/docs/app,https://code.claude.com/docs/en/desktop
+cloud,클라우드 실행,사용 환경,https://learn.chatgpt.com/docs/cloud,https://code.claude.com/docs/en/claude-code-on-the-web
+mobile,모바일,사용 환경,https://learn.chatgpt.com/docs/mobile,https://code.claude.com/docs/en/mobile
+mcp,MCP 연결,확장성,https://learn.chatgpt.com/docs/extend/mcp,https://code.claude.com/docs/en/mcp
+subagents,서브에이전트,확장성,https://learn.chatgpt.com/docs/agent-configuration/subagents,https://code.claude.com/docs/en/sub-agents
+agent_teams,에이전트 팀(다중 세션 협업),확장성,,https://code.claude.com/docs/en/agent-teams
+hooks,Hooks,확장성,https://learn.chatgpt.com/docs/hooks,https://code.claude.com/docs/en/hooks
+skills,Skills,확장성,https://learn.chatgpt.com/docs/build-skills,https://code.claude.com/docs/en/skills
+plugins,플러그인,확장성,https://learn.chatgpt.com/docs/build-plugins,https://code.claude.com/docs/en/plugins/overview
+sdk,SDK(프로그래밍 제어),확장성,https://learn.chatgpt.com/docs/codex-sdk,https://code.claude.com/docs/en/agent-sdk/overview
+instructions,프로젝트 지침 파일,작업 관리,https://learn.chatgpt.com/docs/agent-configuration/agents-md,https://code.claude.com/docs/en/memory
+worktrees,Git worktree 병렬 작업,작업 관리,https://learn.chatgpt.com/docs/environments/git-worktrees,https://code.claude.com/docs/en/worktrees
+scheduled,예약 실행,작업 관리,https://learn.chatgpt.com/docs/automations,https://code.claude.com/docs/en/scheduled-tasks
+computer_use,컴퓨터 사용(GUI 조작),작업 관리,https://learn.chatgpt.com/docs/computer-use,https://code.claude.com/docs/en/computer-use
+sandbox,샌드박스,보안·거버넌스,https://learn.chatgpt.com/docs/sandboxing,https://code.claude.com/docs/en/sandboxing
+security_scan,보안 취약점 점검,보안·거버넌스,https://learn.chatgpt.com/docs/security,https://code.claude.com/docs/en/security-guidance
+code_review,PR 코드 리뷰,협업·연동,https://learn.chatgpt.com/docs/code-review,https://code.claude.com/docs/en/code-review
+github_actions,GitHub Actions,협업·연동,https://learn.chatgpt.com/docs/github-action,https://code.claude.com/docs/en/github-actions
+gitlab,GitLab 연동,협업·연동,https://learn.chatgpt.com/docs/third-party/gitlab,https://code.claude.com/docs/en/gitlab-ci-cd
+slack,Slack 연동,협업·연동,https://learn.chatgpt.com/docs/third-party/slack,https://code.claude.com/docs/en/claude-tag
+linear,Linear 연동,협업·연동,https://learn.chatgpt.com/docs/third-party/linear,

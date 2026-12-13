@@ -206,6 +206,17 @@ def check_trends(con, fails):
     return n
 
 
+def check_features(con, fails):
+    from collect_features import INDEX, get, index_line
+    idx = {pid: get(u) for pid, u in INDEX.items()}
+    n = 0
+    for pid, cat, url, m in con.execute("SELECT entity_id, category, source_url, methodology FROM record WHERE category LIKE 'feature.%'"):
+        if index_line(idx[pid], url) != m.split("Quote: ", 1)[1]:
+            fails.append(("feature", cat, pid, "doc index line changed or missing"))
+        n += 1
+    return n
+
+
 def check_integrity(con, fails):
     q = lambda s: con.execute(s).fetchone()[0]
     rules = {
@@ -228,7 +239,7 @@ if __name__ == "__main__":
     for name, fn in [("manual_quotes", lambda: check_manual(fails)), ("manual_db", lambda: check_db_vs_csv(con, fails)),
                      ("sec_xbrl_fcf", lambda: check_xbrl(con, fails)), ("anthropic", lambda: check_anthropic(con, fails)),
                      ("seed_model", lambda: check_seed_model(fails)), ("github", lambda: check_github(con, fails)),
-                     ("trends", lambda: check_trends(con, fails)), ("integrity", lambda: check_integrity(con, fails))]:
+                     ("trends", lambda: check_trends(con, fails)), ("features", lambda: check_features(con, fails)), ("integrity", lambda: check_integrity(con, fails))]:
         counts[name] = fn()
         print(f"{name}: checked {counts[name]}")
     report = {"run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "checked": counts,

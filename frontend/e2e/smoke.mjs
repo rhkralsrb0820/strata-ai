@@ -23,6 +23,13 @@ for (const r of ROUTES) {
 await page.goto(BASE + "/nope");
 await page.getByText("페이지를 찾을 수 없습니다").waitFor(); // streamed: HTTP 200 by design (Cache Components)
 
+// Competitive: feature matrix rows + 4 charts rendered
+await page.goto(BASE + "/competitive");
+await page.getByText("기능 비교 매트릭스").waitFor();
+assert.equal(await page.locator("table").first().locator("tbody tr").count(), 24, "24 features");
+await page.waitForFunction(() => document.querySelectorAll("canvas").length >= 4);
+if (SHOTS) await page.screenshot({ path: `${SHOTS}/competitive-light.png`, fullPage: true });
+
 // Data Sources: verification status, sample table, filters
 await page.goto(BASE + "/data-sources");
 await page.getByText("실패 0").waitFor();

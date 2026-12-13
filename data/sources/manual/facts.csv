@@ -6,7 +6,6 @@ pr:codex,pricing.plan.pro,as-of 2026-12-13,,From $100 /month,100,USD/month,USD,A
 pr:codex,pricing.plan.business_annual,as-of 2026-12-13,,$20 / user / month,20,USD/user/month,USD,A,https://learn.chatgpt.com/docs/pricing,"Bring Codex into your startup or growing business. $20 / user / month*","Footnote on page: *2+ users, billed annually."
 pr:codex,pricing.plan.business_monthly,as-of 2026-12-13,,$25 per user per month,25,USD/user/month,USD,A,https://learn.chatgpt.com/docs/pricing,"$25 per user per month when billed monthly",
 pr:codex,pricing.plan.enterprise,as-of 2026-12-13,,Contact sales,,,,A,https://learn.chatgpt.com/docs/pricing,"Enterprise & Edu ... Unlock Codex for your entire org",No public price
-pr:claude-code,pricing.plan.free,as-of 2026-12-13,,$0,0,USD/month,USD,A,https://claude.com/pricing,"Free ... $0 Free for everyone",Claude Code not included in Free
 pr:claude-code,pricing.plan.pro_monthly,as-of 2026-12-13,,$20 if billed monthly,20,USD/month,USD,A,https://claude.com/pricing,"$17 Per month with annual subscription discount ( $200 billed up front). $20 if billed monthly.",
 pr:claude-code,pricing.plan.pro_annual,as-of 2026-12-13,,$17 per month (annual),17,USD/month,USD,A,https://claude.com/pricing,"$17 Per month with annual subscription discount",
 pr:claude-code,pricing.plan.max,as-of 2026-12-13,,$100 Per month,100,USD/month,USD,A,https://claude.com/pricing,"Max For all-day work $100 Per month",

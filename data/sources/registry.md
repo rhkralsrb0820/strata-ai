@@ -60,3 +60,10 @@
 | GitHub 이슈 120 + 릴리스 106 | API 재조회: URL·제목·작성일·기간·라벨·PR 여부·태그·게시일 | 통과 |
 | arXiv 100 + HF 58 | arXiv id 일괄 재조회(제목 일치), HF 모델 존재 확인 | 통과 |
 | 무결성 규칙 7개 | 합성(H) 0, 가정(G)은 STRATA만, 출처 없는 원본 0, AI 결과·평가·점수 0 | 통과 |
+
+## Day 6 수집 결과 (2026-12-13)
+
+| 데이터 | 결과 | 비고 |
+|---|---|---|
+| 기능 비교 | 24개 기능 × 2제품 → 45건 (`data/sources/manual/features.csv`) | 근거 = 공식 문서 색인(llms.txt)의 페이지 제목·설명 원문. 빈 칸 3개(Codex: JetBrains·에이전트 팀, Claude Code: Linear)는 "색인에 없음"이지 미지원이 아님 |
+| 가격 수정 | `Claude Code · Free $0` 삭제 | 가격표 원문상 Free 기능 목록에 Claude Code 없음, Pro부터 표기 → 제품 귀속 오류였음 |
