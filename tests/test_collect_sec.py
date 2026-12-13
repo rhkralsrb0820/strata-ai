@@ -22,3 +22,11 @@ def test_facts_keeps_latest_filing_and_splits_annual_quarterly():
     ]}
     out = facts(units)
     assert [(k, v["val"]) for k, v in out] == [("FY", 101), ("Q", 30)]
+
+
+def test_quarters_zero_means_annual_only():
+    units = {"USD": [
+        {"start": "2025-01-01", "end": "2025-12-31", "val": 9, "filed": "2026-02-01", "form": "10-K", "accn": "a"},
+        {"start": "2026-01-01", "end": "2026-03-31", "val": 2, "filed": "2026-04-30", "form": "10-Q", "accn": "b"},
+    ]}
+    assert [(k, v["val"]) for k, v in facts(units, quarters=0)] == [("FY", 9)]

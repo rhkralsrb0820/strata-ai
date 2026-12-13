@@ -42,7 +42,7 @@ def facts(units, annual_years=3, quarters=8):
         if key not in best or f["filed"] > best[key]["filed"]:
             best[key] = f
     fy = sorted((v for k, v in best.items() if k[0] == "FY"), key=lambda v: v["end"])[-annual_years:]
-    q = sorted((v for k, v in best.items() if k[0] == "Q"), key=lambda v: v["end"])[-quarters:]
+    q = sorted((v for k, v in best.items() if k[0] == "Q"), key=lambda v: v["end"])[-quarters:] if quarters else []
     return [("FY", v) for v in fy] + [("Q", v) for v in q]
 
 
@@ -69,7 +69,9 @@ def collect_xbrl(con):
                 continue
             # companies switch concepts over time (e.g. Alphabet): merge all, latest filing wins per period
             merged = {"USD": [dict(f, concept=c) for c in present for f in gaap[c]["units"].get("USD", [])]}
-            for kind, f in facts(merged):
+            # cash-flow items are year-to-date in 10-Qs (only Q1 is 3 months) -> annual only
+            ytd = category in ("financial.capex", "financial.operating_cash_flow")
+            for kind, f in facts(merged, quarters=0 if ytd else 8):
                 concept = f["concept"]
                 period = f"{kind} {f['start']}..{f['end']}"
                 url = f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&type={f['form']}"

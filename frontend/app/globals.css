@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --bg: #f7f7f5;
+  --panel: #ffffff;
+  --sunken: #f0f0ed;
+  --line: #e3e3de;
+  --ink: #1b1c1e;
+  --muted: #64666b;
+  --accent: #2f5bd3;
+  --good: #1f7a4d;
+  --warn: #9a5800;
+  --bad: #b3261e;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1012;
+  --panel: #16171a;
+  --sunken: #1d1f23;
+  --line: #2a2c31;
+  --ink: #e9e9e6;
+  --muted: #9a9ca3;
+  --accent: #7c9cff;
+  --good: #4cc38a;
+  --warn: #e0a243;
+  --bad: #f2786d;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-sunken: var(--sunken);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-good: var(--good);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-geist-sans), "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

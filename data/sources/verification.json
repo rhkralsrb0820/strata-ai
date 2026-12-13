@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-13T10:27:27+00:00",
+ "run_at": "2026-12-13T11:38:29+00:00",
  "checked": {
   "manual_quotes": 36,
   "manual_db": 36,
-  "sec_xbrl_fcf": 240,
+  "sec_xbrl_fcf": 170,
   "anthropic": 12,
   "seed_model": 1,
   "github": 226,

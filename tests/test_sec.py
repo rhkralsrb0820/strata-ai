@@ -18,7 +18,7 @@ def test_throttle_max_5_per_second(monkeypatch):
     start = time.monotonic()
     for _ in range(6):
         sec.get("https://www.sec.gov/x")
-    assert time.monotonic() - start >= 1.0  # 6 calls need >= 5 intervals of 0.2s
+    assert time.monotonic() - start >= 0.97  # 6 calls need 5 intervals of 0.2s (tolerance: Windows timer resolution)
 
 
 def test_placeholder_rejected(monkeypatch):

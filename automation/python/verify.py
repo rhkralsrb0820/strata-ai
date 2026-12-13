@@ -171,12 +171,22 @@ def check_github(con, fails):
     return n
 
 
+def fetch(url, timeout=120):
+    """GET with backoff on 429/503 (arXiv and HF rate-limit repeated audits)."""
+    for wait in (0, 10, 30, 60):
+        time.sleep(wait)
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "STRATA-AI"}), timeout=timeout).read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or wait == 60:
+                raise
+
+
 def check_trends(con, fails):
     rows = con.execute("SELECT source_url, original_value FROM record WHERE category='trend.paper'").fetchall()
     ids = [u.rsplit("/abs/", 1)[1] for u, _ in rows]
-    feed = ET.fromstring(urllib.request.urlopen(urllib.request.Request(
-        "https://export.arxiv.org/api/query?" + urllib.parse.urlencode({"id_list": ",".join(ids), "max_results": len(ids)}),
-        headers={"User-Agent": "STRATA-AI"}), timeout=120).read())
+    feed = ET.fromstring(fetch(
+        "https://export.arxiv.org/api/query?" + urllib.parse.urlencode({"id_list": ",".join(ids), "max_results": len(ids)})))
     ns = {"a": "http://www.w3.org/2005/Atom"}
     live = {e.find("a:id", ns).text: re.sub(r"\s+", " ", e.find("a:title", ns).text).strip() for e in feed.findall("a:entry", ns)}
     for u, t in rows:
@@ -187,8 +197,7 @@ def check_trends(con, fails):
         time.sleep(0.5)
         mid = u.split("huggingface.co/", 1)[1]
         try:
-            m = json.loads(urllib.request.urlopen(urllib.request.Request(
-                f"https://huggingface.co/api/models/{mid}", headers={"User-Agent": "STRATA-AI"}), timeout=60).read())
+            m = json.loads(fetch(f"https://huggingface.co/api/models/{mid}"))
             if m.get("id") != mid:
                 fails.append(("hf", mid, "", "id mismatch"))
         except Exception as ex:  # deleted/renamed models surface here
