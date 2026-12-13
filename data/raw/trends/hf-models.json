@@ -1,0 +1,408 @@
+[
+ {
+  "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "created": "2026-09-01T07:01:09.000Z",
+  "likes": 3775,
+  "downloads": 2171215
+ },
+ {
+  "id": "ccore/Qwen3.5-4B-3D-Coder",
+  "url": "https://huggingface.co/ccore/Qwen3.5-4B-3D-Coder",
+  "created": "2026-10-25T05:43:34.000Z",
+  "likes": 1069,
+  "downloads": 589748
+ },
+ {
+  "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF",
+  "created": "2026-09-26T09:42:51.000Z",
+  "likes": 655,
+  "downloads": 1073827
+ },
+ {
+  "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+  "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2",
+  "created": "2026-10-04T10:44:11.000Z",
+  "likes": 583,
+  "downloads": 1066403
+ },
+ {
+  "id": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+  "url": "https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder",
+  "created": "2026-11-01T22:30:01.000Z",
+  "likes": 352,
+  "downloads": 57919
+ },
+ {
+  "id": "ccore/Inkling-2-Mini-3D-Coder",
+  "url": "https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder",
+  "created": "2026-11-29T01:17:23.000Z",
+  "likes": 279,
+  "downloads": 299754
+ },
+ {
+  "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-Coder-GGUF",
+  "created": "2026-11-02T13:52:10.000Z",
+  "likes": 276,
+  "downloads": 336195
+ },
+ {
+  "id": "peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF",
+  "url": "https://huggingface.co/peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF",
+  "created": "2026-09-08T17:46:15.000Z",
+  "likes": 172,
+  "downloads": 35892
+ },
+ {
+  "id": "ccore/CCORE-Web-Coder-4B",
+  "url": "https://huggingface.co/ccore/CCORE-Web-Coder-4B",
+  "created": "2026-11-20T19:13:07.000Z",
+  "likes": 96,
+  "downloads": 28918
+ },
+ {
+  "id": "agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF",
+  "url": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF",
+  "created": "2026-10-21T07:29:14.000Z",
+  "likes": 93,
+  "downloads": 55099
+ },
+ {
+  "id": "Jackrong/Qwopus3.8-27B-Coder-Flash-GGUF",
+  "url": "https://huggingface.co/Jackrong/Qwopus3.8-27B-Coder-Flash-GGUF",
+  "created": "2026-10-28T01:12:20.000Z",
+  "likes": 87,
+  "downloads": 24993
+ },
+ {
+  "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-GGUF-NInfer",
+  "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-GGUF-NInfer",
+  "created": "2026-10-06T04:24:37.000Z",
+  "likes": 83,
+  "downloads": 44223
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated-GGUF",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated-GGUF",
+  "created": "2026-10-14T05:08:19.000Z",
+  "likes": 59,
+  "downloads": 26406
+ },
+ {
+  "id": "huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+  "url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated",
+  "created": "2026-10-11T15:15:12.000Z",
+  "likes": 52,
+  "downloads": 1610
+ },
+ {
+  "id": "IsValorum/Cyber-Tiel-Coder-35B-A3B-APEX-I-MiniPlus-V2.1-GGUF",
+  "url": "https://huggingface.co/IsValorum/Cyber-Tiel-Coder-35B-A3B-APEX-I-MiniPlus-V2.1-GGUF",
+  "created": "2026-09-29T22:33:44.000Z",
+  "likes": 49,
+  "downloads": 14082
+ },
+ {
+  "id": "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF",
+  "url": "https://huggingface.co/Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF",
+  "created": "2026-11-02T18:20:35.000Z",
+  "likes": 48,
+  "downloads": 198709
+ },
+ {
+  "id": "pragmaticcs/Qwen3.8-KAT-AgentWorld-35B-A3B-Coder-GGUF",
+  "url": "https://huggingface.co/pragmaticcs/Qwen3.8-KAT-AgentWorld-35B-A3B-Coder-GGUF",
+  "created": "2026-10-13T09:50:48.000Z",
+  "likes": 45,
+  "downloads": 916
+ },
+ {
+  "id": "Jackrong/Qwopus3-5-9B-Coder-Flash-GGUF",
+  "url": "https://huggingface.co/Jackrong/Qwopus3-5-9B-Coder-Flash-GGUF",
+  "created": "2026-10-02T00:49:42.000Z",
+  "likes": 44,
+  "downloads": 11226
+ },
+ {
+  "id": "lapadatbogdan/GLM-5.3-Flash-Coder-RCO-152E-GGUF",
+  "url": "https://huggingface.co/lapadatbogdan/GLM-5.3-Flash-Coder-RCO-152E-GGUF",
+  "created": "2026-10-13T02:20:11.000Z",
+  "likes": 44,
+  "downloads": 32584
+ },
+ {
+  "id": "AJ-Gonzalez/coder-lfm3-1.7b-k3.1-pro",
+  "url": "https://huggingface.co/AJ-Gonzalez/coder-lfm3-1.7b-k3.1-pro",
+  "created": "2026-11-11T16:23:10.000Z",
+  "likes": 40,
+  "downloads": 12457
+ },
+ {
+  "id": "Jackrong/Qwopus3.8-27B-Coder-Flash",
+  "url": "https://huggingface.co/Jackrong/Qwopus3.8-27B-Coder-Flash",
+  "created": "2026-10-31T16:13:19.000Z",
+  "likes": 35,
+  "downloads": 591
+ },
+ {
+  "id": "Jab1718/qwen3.8-flash-coder-26gb-gguf",
+  "url": "https://huggingface.co/Jab1718/qwen3.8-flash-coder-26gb-gguf",
+  "created": "2026-09-10T07:21:41.000Z",
+  "likes": 31,
+  "downloads": 1862
+ },
+ {
+  "id": "IsValorum/Tiel-Coder-35B-A3B-APEX-I-MiniPlus-V2.1-GGUF",
+  "url": "https://huggingface.co/IsValorum/Tiel-Coder-35B-A3B-APEX-I-MiniPlus-V2.1-GGUF",
+  "created": "2026-09-22T19:00:05.000Z",
+  "likes": 30,
+  "downloads": 1821
+ },
+ {
+  "id": "alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Coder-Strata-GGUF",
+  "url": "https://huggingface.co/alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Coder-Strata-GGUF",
+  "created": "2026-10-07T06:49:02.000Z",
+  "likes": 29,
+  "downloads": 10698
+ },
+ {
+  "id": "mradermacher/LFM-3-Coder-Claude-Distill-GGUF",
+  "url": "https://huggingface.co/mradermacher/LFM-3-Coder-Claude-Distill-GGUF",
+  "created": "2026-11-08T18:15:05.000Z",
+  "likes": 29,
+  "downloads": 26929
+ },
+ {
+  "id": "ccore/Qwen3-1.7B-GLB-3D-Coder",
+  "url": "https://huggingface.co/ccore/Qwen3-1.7B-GLB-3D-Coder",
+  "created": "2026-11-11T02:49:53.000Z",
+  "likes": 28,
+  "downloads": 9663
+ },
+ {
+  "id": "peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-MLX-oQ4e-MTP",
+  "url": "https://huggingface.co/peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-MLX-oQ4e-MTP",
+  "created": "2026-09-01T00:06:17.000Z",
+  "likes": 27,
+  "downloads": 1816
+ },
+ {
+  "id": "OliviaRossi/Qwen3.5-9B-C3SM-SDM-Agentic-Coder-GGUF",
+  "url": "https://huggingface.co/OliviaRossi/Qwen3.5-9B-C3SM-SDM-Agentic-Coder-GGUF",
+  "created": "2026-09-27T12:45:29.000Z",
+  "likes": 25,
+  "downloads": 1624
+ },
+ {
+  "id": "DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+  "url": "https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+  "created": "2026-09-18T22:10:25.000Z",
+  "likes": 22,
+  "downloads": 18303
+ },
+ {
+  "id": "moolvylabs/Morphy1.1-Coder-Beta-7B-GGUF",
+  "url": "https://huggingface.co/moolvylabs/Morphy1.1-Coder-Beta-7B-GGUF",
+  "created": "2026-11-03T22:24:03.000Z",
+  "likes": 22,
+  "downloads": 58
+ },
+ {
+  "id": "AIconjured/Qwen3.8-27B-TURBO-Fable-ColdFusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-NVFP4-Q8-Q3-GGUF",
+  "url": "https://huggingface.co/AIconjured/Qwen3.8-27B-TURBO-Fable-ColdFusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-NVFP4-Q8-Q3-GGUF",
+  "created": "2026-09-12T17:27:06.000Z",
+  "likes": 21,
+  "downloads": 2428
+ },
+ {
+  "id": "AJ-Gonzalez/coder-lfm3-1.7b",
+  "url": "https://huggingface.co/AJ-Gonzalez/coder-lfm3-1.7b",
+  "created": "2026-11-07T16:31:16.000Z",
+  "likes": 20,
+  "downloads": 5217
+ },
+ {
+  "id": "AJ-Gonzalez/coder-lfm3-1.7b-qwen4-max",
+  "url": "https://huggingface.co/AJ-Gonzalez/coder-lfm3-1.7b-qwen4-max",
+  "created": "2026-11-16T10:37:33.000Z",
+  "likes": 20,
+  "downloads": 67135
+ },
+ {
+  "id": "prithivMLmods/Qwen3.5-4B-3D-Coder-MTP-Repacked",
+  "url": "https://huggingface.co/prithivMLmods/Qwen3.5-4B-3D-Coder-MTP-Repacked",
+  "created": "2026-11-02T12:38:32.000Z",
+  "likes": 19,
+  "downloads": 8477
+ },
+ {
+  "id": "Abiray/Qwen3.8-Flash-Next-Orca-Abliterated-GSQ-RCO-Coder-GGUF",
+  "url": "https://huggingface.co/Abiray/Qwen3.8-Flash-Next-Orca-Abliterated-GSQ-RCO-Coder-GGUF",
+  "created": "2026-10-23T12:29:54.000Z",
+  "likes": 18,
+  "downloads": 19736
+ },
+ {
+  "id": "Grawnch/Kimi-K3.1-Pro-Coder",
+  "url": "https://huggingface.co/Grawnch/Kimi-K3.1-Pro-Coder",
+  "created": "2026-11-08T01:13:03.000Z",
+  "likes": 18,
+  "downloads": 1163
+ },
+ {
+  "id": "prithivMLmods/Qwen3.5-4B-3D-Coder-GGUF",
+  "url": "https://huggingface.co/prithivMLmods/Qwen3.5-4B-3D-Coder-GGUF",
+  "created": "2026-10-30T08:59:01.000Z",
+  "likes": 17,
+  "downloads": 6106
+ },
+ {
+  "id": "peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-MLX-oQ6e-MTP",
+  "url": "https://huggingface.co/peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-MLX-oQ6e-MTP",
+  "created": "2026-09-01T00:06:18.000Z",
+  "likes": 16,
+  "downloads": 691
+ },
+ {
+  "id": "nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-NVFP4-NInfer",
+  "url": "https://huggingface.co/nerkyor/Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-NVFP4-NInfer",
+  "created": "2026-10-05T01:59:57.000Z",
+  "likes": 16,
+  "downloads": 0
+ },
+ {
+  "id": "hirundo-io/Qwen3-Coder-30B-A3B-Instruct-Westernized",
+  "url": "https://huggingface.co/hirundo-io/Qwen3-Coder-30B-A3B-Instruct-Westernized",
+  "created": "2026-10-13T22:47:41.000Z",
+  "likes": 16,
+  "downloads": 1520
+ },
+ {
+  "id": "Jackrong/Kestrel-4B-Coder-GGUF",
+  "url": "https://huggingface.co/Jackrong/Kestrel-4B-Coder-GGUF",
+  "created": "2026-10-24T02:02:37.000Z",
+  "likes": 16,
+  "downloads": 2917
+ },
+ {
+  "id": "IsValorum/KAT-Coder-V2.5-Dev-APEX-I-MiniPlus-V2.1-GGUF",
+  "url": "https://huggingface.co/IsValorum/KAT-Coder-V2.5-Dev-APEX-I-MiniPlus-V2.1-GGUF",
+  "created": "2026-09-18T03:31:24.000Z",
+  "likes": 14,
+  "downloads": 1161
+ },
+ {
+  "id": "IsValorum/Tiel-Coder-35B-A3B-APEX-I-NanoPlus-GGUF",
+  "url": "https://huggingface.co/IsValorum/Tiel-Coder-35B-A3B-APEX-I-NanoPlus-GGUF",
+  "created": "2026-09-24T19:18:53.000Z",
+  "likes": 14,
+  "downloads": 1205
+ },
+ {
+  "id": "Jackrong/Qwopus3-5-9B-Coder-Flash",
+  "url": "https://huggingface.co/Jackrong/Qwopus3-5-9B-Coder-Flash",
+  "created": "2026-10-01T15:04:43.000Z",
+  "likes": 14,
+  "downloads": 359
+ },
+ {
+  "id": "litert-community/Qwen3.5-4B-3D-Coder",
+  "url": "https://huggingface.co/litert-community/Qwen3.5-4B-3D-Coder",
+  "created": "2026-11-02T11:17:29.000Z",
+  "likes": 14,
+  "downloads": 1352
+ },
+ {
+  "id": "YTan2000/Qwopus3.8-27B-Coder-Flash-TQ",
+  "url": "https://huggingface.co/YTan2000/Qwopus3.8-27B-Coder-Flash-TQ",
+  "created": "2026-11-03T07:29:58.000Z",
+  "likes": 14,
+  "downloads": 2033
+ },
+ {
+  "id": "IsValorum/Cyber-Tiel-Coder-35B-A3B-APEX-I-NanoPlus-GGUF",
+  "url": "https://huggingface.co/IsValorum/Cyber-Tiel-Coder-35B-A3B-APEX-I-NanoPlus-GGUF",
+  "created": "2026-09-29T22:33:45.000Z",
+  "likes": 13,
+  "downloads": 1857
+ },
+ {
+  "id": "DatKurai/Qwen3.8-Flash-Next-GSQ-RCO-Coder-Uncen-IQ1_M-GGUF",
+  "url": "https://huggingface.co/DatKurai/Qwen3.8-Flash-Next-GSQ-RCO-Coder-Uncen-IQ1_M-GGUF",
+  "created": "2026-10-12T17:13:13.000Z",
+  "likes": 13,
+  "downloads": 55888
+ },
+ {
+  "id": "Fbjfhvgv/Qwen2.5-Coder-7B-Instruct-Uncensored-GGUF",
+  "url": "https://huggingface.co/Fbjfhvgv/Qwen2.5-Coder-7B-Instruct-Uncensored-GGUF",
+  "created": "2026-09-17T04:41:53.000Z",
+  "likes": 12,
+  "downloads": 1839
+ },
+ {
+  "id": "Schnuckade/LFM-3-Coder-Claude-Distill",
+  "url": "https://huggingface.co/Schnuckade/LFM-3-Coder-Claude-Distill",
+  "created": "2026-09-17T16:07:37.000Z",
+  "likes": 12,
+  "downloads": 4691
+ },
+ {
+  "id": "IsValorum/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated-VAL-APEX-I-MiniPlus-V3-GGUF",
+  "url": "https://huggingface.co/IsValorum/Huihui-Qwen3.8-27B-Coder390-EfficientThink-abliterated-VAL-APEX-I-MiniPlus-V3-GGUF",
+  "created": "2026-10-14T20:35:28.000Z",
+  "likes": 12,
+  "downloads": 4440
+ },
+ {
+  "id": "Shockem/Qwen3.8-27b-Terse-Coder-LoRA",
+  "url": "https://huggingface.co/Shockem/Qwen3.8-27b-Terse-Coder-LoRA",
+  "created": "2026-09-17T15:42:05.000Z",
+  "likes": 11,
+  "downloads": 436
+ },
+ {
+  "id": "nitayrabi/Cyber-Tiel-Coder-35B-A3B-LoopFix-GGUF",
+  "url": "https://huggingface.co/nitayrabi/Cyber-Tiel-Coder-35B-A3B-LoopFix-GGUF",
+  "created": "2026-11-03T09:15:53.000Z",
+  "likes": 11,
+  "downloads": 1088
+ },
+ {
+  "id": "jsbaicenter/Aztec-Coder-4B",
+  "url": "https://huggingface.co/jsbaicenter/Aztec-Coder-4B",
+  "created": "2026-09-25T22:08:33.000Z",
+  "likes": 10,
+  "downloads": 156
+ },
+ {
+  "id": "ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+  "url": "https://huggingface.co/ggml-org/Qwen3-Coder-30B-A3B-Instruct-GGUF",
+  "created": "2026-10-22T12:16:27.000Z",
+  "likes": 10,
+  "downloads": 131225
+ },
+ {
+  "id": "jashepp/Qwen3.8-27B-4x-ties-merge-brilliance-coder390-cybersecurity-veriloop-GGUF",
+  "url": "https://huggingface.co/jashepp/Qwen3.8-27B-4x-ties-merge-brilliance-coder390-cybersecurity-veriloop-GGUF",
+  "created": "2026-11-21T13:24:45.000Z",
+  "likes": 10,
+  "downloads": 16397
+ },
+ {
+  "id": "Jackrong/Qwopus3.5-9B-Coder-Flash-v2-GGUF",
+  "url": "https://huggingface.co/Jackrong/Qwopus3.5-9B-Coder-Flash-v2-GGUF",
+  "created": "2026-11-23T03:59:17.000Z",
+  "likes": 10,
+  "downloads": 21949
+ },
+ {
+  "id": "ponzles/Agentic-Harness-3D-Coder-GGUF",
+  "url": "https://huggingface.co/ponzles/Agentic-Harness-3D-Coder-GGUF",
+  "created": "2026-11-27T20:46:57.000Z",
+  "likes": 10,
+  "downloads": 107097
+ }
+]

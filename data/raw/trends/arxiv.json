@@ -1,0 +1,887 @@
+{
+ "query": "(abs:\"coding agent\" OR abs:\"code generation\" OR abs:\"software engineering agent\" OR abs:\"AI coding assistant\") AND submittedDate:[202609010000 TO 202611302359]",
+ "total": 1413,
+ "items": [
+  {
+   "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+   "url": "http://arxiv.org/abs/2612.00485v1",
+   "published": "2026-11-30T22:41:26Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Faster than the West: agentic engineering of a portable fast Fourier transform",
+   "url": "http://arxiv.org/abs/2612.00427v1",
+   "published": "2026-11-30T22:02:41Z",
+   "categories": [
+    "cs.MS",
+    "cs.AI",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing",
+   "url": "http://arxiv.org/abs/2612.00307v1",
+   "published": "2026-11-30T20:20:32Z",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+   "url": "http://arxiv.org/abs/2611.41871v1",
+   "published": "2026-11-30T18:48:37Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+   "url": "http://arxiv.org/abs/2611.41846v2",
+   "published": "2026-11-30T18:39:03Z",
+   "categories": [
+    "cs.RO"
+   ]
+  },
+  {
+   "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+   "url": "http://arxiv.org/abs/2611.41797v1",
+   "published": "2026-11-30T18:21:28Z",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "GameRecreationBench: Can Multimodal Coding Agents Recreate Games through Interactive Play?",
+   "url": "http://arxiv.org/abs/2611.41733v1",
+   "published": "2026-11-30T17:46:11Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+   "url": "http://arxiv.org/abs/2612.02506v1",
+   "published": "2026-11-30T17:41:48Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Automatic amplitude generation with DiaGen",
+   "url": "http://arxiv.org/abs/2611.41668v1",
+   "published": "2026-11-30T17:17:37Z",
+   "categories": [
+    "hep-ph",
+    "hep-th"
+   ]
+  },
+  {
+   "title": "Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks",
+   "url": "http://arxiv.org/abs/2612.00105v1",
+   "published": "2026-11-30T17:15:03Z",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+   "url": "http://arxiv.org/abs/2611.41619v1",
+   "published": "2026-11-30T16:52:04Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+   "url": "http://arxiv.org/abs/2611.41314v2",
+   "published": "2026-11-30T14:45:25Z",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+   "url": "http://arxiv.org/abs/2611.41277v1",
+   "published": "2026-11-30T14:28:44Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "SICP Industry Summit 2026-07: AI and Secure Software Development Summit",
+   "url": "http://arxiv.org/abs/2611.41239v1",
+   "published": "2026-11-30T14:09:36Z",
+   "categories": [
+    "cs.CR",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications",
+   "url": "http://arxiv.org/abs/2611.41210v1",
+   "published": "2026-11-30T13:51:25Z",
+   "categories": [
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+   "url": "http://arxiv.org/abs/2611.40983v1",
+   "published": "2026-11-30T11:55:45Z",
+   "categories": [
+    "cs.AI",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "ClayBench: Evaluating Text-to-Clay-to-Video Generation",
+   "url": "http://arxiv.org/abs/2611.40848v1",
+   "published": "2026-11-30T10:14:01Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+   "url": "http://arxiv.org/abs/2611.40820v1",
+   "published": "2026-11-30T09:54:34Z",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+   "url": "http://arxiv.org/abs/2611.40707v2",
+   "published": "2026-11-30T08:53:20Z",
+   "categories": [
+    "cs.AI",
+    "cs.LO"
+   ]
+  },
+  {
+   "title": "SceneWright: Benchmarking Coding Agents on Multi-View Procedural 3D Modeling of Outdoor Scenes",
+   "url": "http://arxiv.org/abs/2611.40692v1",
+   "published": "2026-11-30T08:39:45Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels",
+   "url": "http://arxiv.org/abs/2611.40661v1",
+   "published": "2026-11-30T08:23:56Z",
+   "categories": [
+    "cs.PL",
+    "cs.LO",
+    "cs.OS"
+   ]
+  },
+  {
+   "title": "BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance",
+   "url": "http://arxiv.org/abs/2611.40640v1",
+   "published": "2026-11-30T08:04:20Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?",
+   "url": "http://arxiv.org/abs/2611.40622v1",
+   "published": "2026-11-30T07:50:49Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget",
+   "url": "http://arxiv.org/abs/2611.40586v1",
+   "published": "2026-11-30T07:08:12Z",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics",
+   "url": "http://arxiv.org/abs/2611.40568v1",
+   "published": "2026-11-30T06:49:21Z",
+   "categories": [
+    "cs.RO"
+   ]
+  },
+  {
+   "title": "Code2Figure: Generating Implementation-Faithful and Controllable Method Figures from Research Code",
+   "url": "http://arxiv.org/abs/2611.40508v1",
+   "published": "2026-11-30T05:53:18Z",
+   "categories": [
+    "cs.CV",
+    "cs.CL",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "Governance Without Authorship: Answering for Agent-Built Systems",
+   "url": "http://arxiv.org/abs/2612.11807v1",
+   "published": "2026-11-30T04:17:19Z",
+   "categories": [
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+   "url": "http://arxiv.org/abs/2611.40368v2",
+   "published": "2026-11-30T03:57:19Z",
+   "categories": [
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+   "url": "http://arxiv.org/abs/2611.40353v1",
+   "published": "2026-11-30T03:43:04Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations",
+   "url": "http://arxiv.org/abs/2611.40331v1",
+   "published": "2026-11-30T03:15:07Z",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "Losing and Reclaiming Control: How People Describe Control Breakdowns in Public AI Coding-Agent Incidents",
+   "url": "http://arxiv.org/abs/2611.40089v1",
+   "published": "2026-11-29T21:52:42Z",
+   "categories": [
+    "cs.HC",
+    "cs.CR"
+   ]
+  },
+  {
+   "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+   "url": "http://arxiv.org/abs/2611.39988v1",
+   "published": "2026-11-29T19:07:56Z",
+   "categories": [
+    "cs.CV",
+    "cs.MM"
+   ]
+  },
+  {
+   "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
+   "url": "http://arxiv.org/abs/2611.39717v1",
+   "published": "2026-11-29T14:41:31Z",
+   "categories": [
+    "cs.AI",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation",
+   "url": "http://arxiv.org/abs/2611.39699v1",
+   "published": "2026-11-29T14:23:23Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+   "url": "http://arxiv.org/abs/2611.39561v2",
+   "published": "2026-11-29T11:25:13Z",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.MA"
+   ]
+  },
+  {
+   "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+   "url": "http://arxiv.org/abs/2611.39516v1",
+   "published": "2026-11-29T10:19:36Z",
+   "categories": [
+    "cs.CL",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+   "url": "http://arxiv.org/abs/2611.39431v1",
+   "published": "2026-11-29T07:48:27Z",
+   "categories": [
+    "cs.RO"
+   ]
+  },
+  {
+   "title": "Explicit authorization scope improves LLM-based permission checking in coding agents",
+   "url": "http://arxiv.org/abs/2611.39420v1",
+   "published": "2026-11-29T07:29:07Z",
+   "categories": [
+    "cs.AI",
+    "cs.CR",
+    "cs.LG"
+   ]
+  },
+  {
+   "title": "Thompson-Sampled Curriculum for GRPO: Improving the Accuracy-Rollout Efficiency Frontier",
+   "url": "http://arxiv.org/abs/2611.39369v1",
+   "published": "2026-11-29T05:57:56Z",
+   "categories": [
+    "cs.LG",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "You Don't Need Long Context, You Need the Record",
+   "url": "http://arxiv.org/abs/2611.39334v1",
+   "published": "2026-11-29T04:46:06Z",
+   "categories": [
+    "cs.AI",
+    "cs.DB"
+   ]
+  },
+  {
+   "title": "Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs",
+   "url": "http://arxiv.org/abs/2611.39217v1",
+   "published": "2026-11-29T01:34:14Z",
+   "categories": [
+    "cs.DC",
+    "cs.LG"
+   ]
+  },
+  {
+   "title": "GFortran and ifx SIMD Performance on Intel Tiger Lake",
+   "url": "http://arxiv.org/abs/2612.04381v1",
+   "published": "2026-11-29T01:12:28Z",
+   "categories": [
+    "cs.AR"
+   ]
+  },
+  {
+   "title": "TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport",
+   "url": "http://arxiv.org/abs/2611.39168v1",
+   "published": "2026-11-28T23:43:00Z",
+   "categories": [
+    "cs.IT",
+    "cs.LG"
+   ]
+  },
+  {
+   "title": "Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning",
+   "url": "http://arxiv.org/abs/2611.38931v1",
+   "published": "2026-11-28T15:59:19Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Can Code Carry Artistic Style? Executable Programs as Transferable Art",
+   "url": "http://arxiv.org/abs/2611.38908v1",
+   "published": "2026-11-28T15:25:55Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+   "url": "http://arxiv.org/abs/2611.38759v1",
+   "published": "2026-11-28T11:43:08Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+   "url": "http://arxiv.org/abs/2611.38660v1",
+   "published": "2026-11-28T08:54:42Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "TinyMonOS: An Operating System Entirely Written by AI Built by a Compiler Entirely Written by AI",
+   "url": "http://arxiv.org/abs/2611.38658v1",
+   "published": "2026-11-28T08:52:35Z",
+   "categories": [
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents",
+   "url": "http://arxiv.org/abs/2611.38648v2",
+   "published": "2026-11-28T08:43:29Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+   "url": "http://arxiv.org/abs/2611.38637v1",
+   "published": "2026-11-28T08:28:09Z",
+   "categories": [
+    "cs.AI",
+    "cs.AR",
+    "cs.LG"
+   ]
+  },
+  {
+   "title": "MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design",
+   "url": "http://arxiv.org/abs/2611.38523v1",
+   "published": "2026-11-28T04:49:33Z",
+   "categories": [
+    "cs.RO"
+   ]
+  },
+  {
+   "title": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+   "url": "http://arxiv.org/abs/2611.38442v1",
+   "published": "2026-11-28T02:26:03Z",
+   "categories": [
+    "cs.CL",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity",
+   "url": "http://arxiv.org/abs/2611.38421v2",
+   "published": "2026-11-28T01:46:43Z",
+   "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "A record-winning optimization algorithm for the Heilbronn triangle problem with AI assistance",
+   "url": "http://arxiv.org/abs/2611.38364v1",
+   "published": "2026-11-27T23:26:28Z",
+   "categories": [
+    "math.OC",
+    "math.CO"
+   ]
+  },
+  {
+   "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "url": "http://arxiv.org/abs/2611.38151v1",
+   "published": "2026-11-27T19:00:03Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+   "url": "http://arxiv.org/abs/2611.37936v1",
+   "published": "2026-11-27T18:57:10Z",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents",
+   "url": "http://arxiv.org/abs/2611.38125v1",
+   "published": "2026-11-27T17:00:31Z",
+   "categories": [
+    "cs.CR",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+   "url": "http://arxiv.org/abs/2611.37700v1",
+   "published": "2026-11-27T16:22:29Z",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars",
+   "url": "http://arxiv.org/abs/2611.37689v1",
+   "published": "2026-11-27T16:17:52Z",
+   "categories": [
+    "cs.CV",
+    "cs.RO"
+   ]
+  },
+  {
+   "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+   "url": "http://arxiv.org/abs/2611.37679v2",
+   "published": "2026-11-27T16:13:18Z",
+   "categories": [
+    "cs.AR",
+    "cs.AI",
+    "cs.MA"
+   ]
+  },
+  {
+   "title": "Coding Agents Are Zero-Shot Coordinators",
+   "url": "http://arxiv.org/abs/2611.37528v1",
+   "published": "2026-11-27T14:29:39Z",
+   "categories": [
+    "cs.LG"
+   ]
+  },
+  {
+   "title": "Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications",
+   "url": "http://arxiv.org/abs/2611.37505v1",
+   "published": "2026-11-27T14:15:35Z",
+   "categories": [
+    "cs.HC"
+   ]
+  },
+  {
+   "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+   "url": "http://arxiv.org/abs/2611.37474v1",
+   "published": "2026-11-27T13:53:34Z",
+   "categories": [
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "Merged, but Did It Fix the Issue? Using LLMs to Link GitHub Issues to Their Fixes",
+   "url": "http://arxiv.org/abs/2611.37465v1",
+   "published": "2026-11-27T13:48:27Z",
+   "categories": [
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "ABRA-CAD: Geometry-Guided Reconstruction of CAD Solids and Construction Programs",
+   "url": "http://arxiv.org/abs/2611.37420v1",
+   "published": "2026-11-27T13:15:43Z",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+   "url": "http://arxiv.org/abs/2611.37395v1",
+   "published": "2026-11-27T13:00:28Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.CL"
+   ]
+  },
+  {
+   "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+   "url": "http://arxiv.org/abs/2611.37359v1",
+   "published": "2026-11-27T12:33:53Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming",
+   "url": "http://arxiv.org/abs/2611.37342v1",
+   "published": "2026-11-27T12:15:20Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+   "url": "http://arxiv.org/abs/2611.37129v1",
+   "published": "2026-11-27T09:16:23Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "CodingVBench: Rethinking Video Quality Evaluation Beyond Generative Models",
+   "url": "http://arxiv.org/abs/2611.36927v2",
+   "published": "2026-11-27T05:39:35Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+   "url": "http://arxiv.org/abs/2611.36857v2",
+   "published": "2026-11-27T03:52:26Z",
+   "categories": [
+    "cs.AR",
+    "cs.AI",
+    "cs.LO"
+   ]
+  },
+  {
+   "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents",
+   "url": "http://arxiv.org/abs/2611.36831v1",
+   "published": "2026-11-27T03:02:25Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "PipeLilt: Reducing Bubbles in Pipeline-Parallel LLM Serving",
+   "url": "http://arxiv.org/abs/2611.36722v2",
+   "published": "2026-11-26T23:21:52Z",
+   "categories": [
+    "cs.DC"
+   ]
+  },
+  {
+   "title": "ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
+   "url": "http://arxiv.org/abs/2611.36565v1",
+   "published": "2026-11-26T18:59:13Z",
+   "categories": [
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
+   "url": "http://arxiv.org/abs/2611.36505v1",
+   "published": "2026-11-26T18:16:12Z",
+   "categories": [
+    "eess.SP"
+   ]
+  },
+  {
+   "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+   "url": "http://arxiv.org/abs/2611.36378v1",
+   "published": "2026-11-26T16:53:18Z",
+   "categories": [
+    "cs.AI",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
+   "url": "http://arxiv.org/abs/2611.36353v1",
+   "published": "2026-11-26T16:32:08Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
+   "url": "http://arxiv.org/abs/2611.36351v1",
+   "published": "2026-11-26T16:30:14Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
+   "url": "http://arxiv.org/abs/2611.36339v1",
+   "published": "2026-11-26T16:19:38Z",
+   "categories": [
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving",
+   "url": "http://arxiv.org/abs/2611.36233v1",
+   "published": "2026-11-26T15:23:43Z",
+   "categories": [
+    "cs.DC"
+   ]
+  },
+  {
+   "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+   "url": "http://arxiv.org/abs/2611.36206v1",
+   "published": "2026-11-26T15:03:36Z",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Waypoint: Collaborative Planning and Authorising with Coding Agents",
+   "url": "http://arxiv.org/abs/2611.36197v1",
+   "published": "2026-11-26T14:54:24Z",
+   "categories": [
+    "cs.HC",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware",
+   "url": "http://arxiv.org/abs/2611.35798v1",
+   "published": "2026-11-26T09:19:46Z",
+   "categories": [
+    "cs.RO",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker",
+   "url": "http://arxiv.org/abs/2611.35774v1",
+   "published": "2026-11-26T08:45:17Z",
+   "categories": [
+    "cs.CY"
+   ]
+  },
+  {
+   "title": "A-Train: Agentic End-to-End Optimization for Efficient ML Training",
+   "url": "http://arxiv.org/abs/2611.35680v1",
+   "published": "2026-11-26T07:32:19Z",
+   "categories": [
+    "cs.LG"
+   ]
+  },
+  {
+   "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+   "url": "http://arxiv.org/abs/2611.35635v1",
+   "published": "2026-11-26T06:46:40Z",
+   "categories": [
+    "cs.AI",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation",
+   "url": "http://arxiv.org/abs/2611.38055v1",
+   "published": "2026-11-25T23:22:23Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LO"
+   ]
+  },
+  {
+   "title": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+   "url": "http://arxiv.org/abs/2611.35250v1",
+   "published": "2026-11-25T21:43:50Z",
+   "categories": [
+    "cs.SE",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Demonstration of Logical Gates on a Fault-Tolerantly Encoded Logical Qutrit",
+   "url": "http://arxiv.org/abs/2611.35242v2",
+   "published": "2026-11-25T21:27:41Z",
+   "categories": [
+    "quant-ph"
+   ]
+  },
+  {
+   "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+   "url": "http://arxiv.org/abs/2611.34849v1",
+   "published": "2026-11-25T18:23:41Z",
+   "categories": [
+    "cs.RO",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "url": "http://arxiv.org/abs/2611.34813v1",
+   "published": "2026-11-25T18:01:22Z",
+   "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "cs.MM"
+   ]
+  },
+  {
+   "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+   "url": "http://arxiv.org/abs/2611.34675v1",
+   "published": "2026-11-25T16:39:10Z",
+   "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+   ]
+  },
+  {
+   "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+   "url": "http://arxiv.org/abs/2611.34671v1",
+   "published": "2026-11-25T16:37:10Z",
+   "categories": [
+    "cs.RO",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
+   "url": "http://arxiv.org/abs/2611.34656v1",
+   "published": "2026-11-25T16:29:37Z",
+   "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.MA"
+   ]
+  },
+  {
+   "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+   "url": "http://arxiv.org/abs/2611.34584v2",
+   "published": "2026-11-25T15:45:44Z",
+   "categories": [
+    "math.OC"
+   ]
+  },
+  {
+   "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+   "url": "http://arxiv.org/abs/2611.38050v3",
+   "published": "2026-11-25T15:30:52Z",
+   "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG",
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "SemProxy: Semantic 3D Proxies for Controllable Agentic 3D Modeling",
+   "url": "http://arxiv.org/abs/2611.34414v1",
+   "published": "2026-11-25T14:08:05Z",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  },
+  {
+   "title": "SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals in the IDE",
+   "url": "http://arxiv.org/abs/2611.34377v1",
+   "published": "2026-11-25T13:42:16Z",
+   "categories": [
+    "cs.SE"
+   ]
+  },
+  {
+   "title": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
+   "url": "http://arxiv.org/abs/2611.34363v1",
+   "published": "2026-11-25T13:30:26Z",
+   "categories": [
+    "cs.LG",
+    "cs.CL",
+    "cs.DB"
+   ]
+  },
+  {
+   "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+   "url": "http://arxiv.org/abs/2611.34292v3",
+   "published": "2026-11-25T12:46:28Z",
+   "categories": [
+    "cs.CV",
+    "cs.AI"
+   ]
+  }
+ ]
+}

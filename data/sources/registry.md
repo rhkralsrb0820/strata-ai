@@ -35,3 +35,15 @@
 | 상태 | open 63 · closed 57 · 중복 표시 10 | 중복 = `state_reason=duplicate` 또는 duplicate 라벨 |
 | 개인정보 | 작성자 미저장, 이메일·키·사용자 경로·IP·@멘션 마스킹. 잔존 검사 0건 | 원문(`issues.jsonl`)은 **공개 repo에 올리지 않음** — 제3자 게시물 재배포 회피, 수집기로 재생성 |
 | 릴리스 (정식만) | Codex 38 · Claude Code 68 | 프리릴리스(Codex 알파 248건) 제외 |
+
+## Day 4 수집 결과 (2026-12-13)
+
+| 데이터 | 결과 | 비고 |
+|---|---|---|
+| SEC XBRL (MSFT·GOOGL·META) | 209건: 매출·매출총이익·영업이익·순이익·R&D·Capex·영업현금흐름, 연간 3년 + 최근 8분기 | 최신: MSFT FY2026(6월 결산)·Q 2026-09, GOOGL/META FY2025·Q 2026-09. 회사 전체 수치(AI 제품 매출 아님). Meta·Alphabet은 GrossProfit 미공시 |
+| FCF (가공) | 31건 = 영업현금흐름 − Capex | layer=processed, 회사 자체 FCF 정의와 다를 수 있음 |
+| Anthropic S-1/A | 10건: 매출·순손실 × FY23/24/25, 9M25/9M26 | 표 파싱 테스트 포함. 연간=감사, 9개월=미감사 |
+| OpenAI 공식 발표 (openai.com) | 4건: 2024-10 $6.6B@$157B, 2024-10 $4B 신용한도, 2025-03 $40B@$300B, 2025-10 재편(재단 26%≈$130B, MS≈27%) | RSS 1,459건 키워드 검색 + 원문 인용. 2026년 투자 발표는 발견 못함. 언론 보도·추정치 미사용 |
+| 가격 (공식 페이지 원문) | Codex 플랜 7 · Claude Code 플랜 9 · API 단가 5개 모델 | `data/sources/manual/facts.csv`, 원문 인용 포함, 상태 unverified → PM 확인 필요 |
+| arXiv | 키워드 일치 1,413건 중 최신 100건 저장 | 키워드가 넓음(관심도 지표, 채택률 아님) |
+| Hugging Face | "coder" 상위 500(좋아요순) 중 기간 내 생성 58개 | 좋아요 = 관심도 지표만 |

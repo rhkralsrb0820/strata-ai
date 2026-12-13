@@ -1,0 +1,36 @@
+entity_id,category,period,published_at,original_value,normalized_value,unit,currency,evidence_class,source_url,quote,limitations
+pr:codex,pricing.plan.free,as-of 2026-12-13,,$0 /month,0,USD/month,USD,A,https://learn.chatgpt.com/docs/pricing,"Free ... $0 /month",Codex shares usage with ChatGPT Work
+pr:codex,pricing.plan.go,as-of 2026-12-13,,$8 /month,8,USD/month,USD,A,https://learn.chatgpt.com/docs/pricing,"Use Codex for lightweight coding tasks. $8 /month",
+pr:codex,pricing.plan.plus,as-of 2026-12-13,,$20 /month,20,USD/month,USD,A,https://learn.chatgpt.com/docs/pricing,"Power a few focused coding sessions each week. $20 /month",Weekly limits may apply
+pr:codex,pricing.plan.pro,as-of 2026-12-13,,From $100 /month,100,USD/month,USD,A,https://learn.chatgpt.com/docs/pricing,"Plans at $100, $200, or $500 USD per month",Lowest tier shown
+pr:codex,pricing.plan.business_annual,as-of 2026-12-13,,$20 / user / month,20,USD/user/month,USD,A,https://learn.chatgpt.com/docs/pricing,"$20 / user / month* ... *2+ users, billed annually",
+pr:codex,pricing.plan.business_monthly,as-of 2026-12-13,,$25 per user per month,25,USD/user/month,USD,A,https://learn.chatgpt.com/docs/pricing,"$25 per user per month when billed monthly",
+pr:codex,pricing.plan.enterprise,as-of 2026-12-13,,Contact sales,,,,A,https://learn.chatgpt.com/docs/pricing,"Enterprise & Edu ... Unlock Codex for your entire org",No public price
+pr:claude-code,pricing.plan.free,as-of 2026-12-13,,$0,0,USD/month,USD,A,https://claude.com/pricing,"Free ... $0 Free for everyone",Claude Code not included in Free
+pr:claude-code,pricing.plan.pro_monthly,as-of 2026-12-13,,$20 if billed monthly,20,USD/month,USD,A,https://claude.com/pricing,"$17 Per month with annual subscription discount ($200 billed up front). $20 if billed monthly",
+pr:claude-code,pricing.plan.pro_annual,as-of 2026-12-13,,$17 per month (annual),17,USD/month,USD,A,https://claude.com/pricing,"$17 Per month with annual subscription discount",
+pr:claude-code,pricing.plan.max,as-of 2026-12-13,,$100 Per month,100,USD/month,USD,A,https://claude.com/pricing,"Max For all-day work $100 Per month",
+pr:claude-code,pricing.plan.ultra,as-of 2026-12-13,,$200 Per month,200,USD/month,USD,A,https://claude.com/pricing,"Ultra For your longest tasks $200 Per month",
+pr:claude-code,pricing.plan.team_standard_annual,as-of 2026-12-13,,$20 per seat / month (annual),20,USD/user/month,USD,A,https://claude.com/pricing,"$20 Per seat / month if billed annually. $25 if billed monthly.",
+pr:claude-code,pricing.plan.team_standard_monthly,as-of 2026-12-13,,$25 per seat / month,25,USD/user/month,USD,A,https://claude.com/pricing,"$25 if billed monthly",
+pr:claude-code,pricing.plan.team_premium_annual,as-of 2026-12-13,,$100 per seat / month (annual),100,USD/user/month,USD,A,https://claude.com/pricing,"$100 Per seat / month if billed annually. $125 if billed monthly.",
+pr:claude-code,pricing.plan.enterprise,as-of 2026-12-13,,US$20/seat/month + usage,20,USD/user/month,USD,A,https://claude.com/pricing,"US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.",Plus usage at API rates
+md:gpt-6.3-astra,pricing.api.input,as-of 2026-12-13,,$8 per million input tokens,8,USD/MTok,USD,A,https://learn.chatgpt.com/docs/pricing,"GPT-6.3 Astra and GPT-6.2 Astra each cost $8 per million input tokens, $0.40 per million cached input tokens, and $40 per million output tokens",Standard speed USD usage-based billing
+md:gpt-6.3-astra,pricing.api.cached_input,as-of 2026-12-13,,$0.40 per million cached input tokens,0.4,USD/MTok,USD,A,https://learn.chatgpt.com/docs/pricing,(same sentence),
+md:gpt-6.3-astra,pricing.api.output,as-of 2026-12-13,,$40 per million output tokens,40,USD/MTok,USD,A,https://learn.chatgpt.com/docs/pricing,(same sentence),
+md:gpt-6.2-sol,pricing.api.input,as-of 2026-12-13,,$2,2,USD/MTok,USD,A,https://learn.chatgpt.com/docs/pricing,"GPT-6.2 Sol costs $2, $0.10, and $10 per million input, cached input, and output tokens",
+md:gpt-6.2-sol,pricing.api.cached_input,as-of 2026-12-13,,$0.10,0.1,USD/MTok,USD,A,https://learn.chatgpt.com/docs/pricing,(same sentence),
+md:gpt-6.2-sol,pricing.api.output,as-of 2026-12-13,,$10,10,USD/MTok,USD,A,https://learn.chatgpt.com/docs/pricing,(same sentence),
+md:claude-fable-5.2,pricing.api.input,as-of 2026-12-13,,$8 / MTok,8,USD/MTok,USD,A,https://claude.com/pricing,"Fable 5.2 ... Read $0.20 / MTok Write $10 / MTok Input $8 / MTok Output $40 / MTok",
+md:claude-fable-5.2,pricing.api.cached_input,as-of 2026-12-13,,Read $0.20 / MTok,0.2,USD/MTok,USD,A,https://claude.com/pricing,(same row),Cache read; 5-minute TTL
+md:claude-fable-5.2,pricing.api.output,as-of 2026-12-13,,$40 / MTok,40,USD/MTok,USD,A,https://claude.com/pricing,(same row),
+md:claude-opus-5.5,pricing.api.input,as-of 2026-12-13,,$4 / MTok,4,USD/MTok,USD,A,https://claude.com/pricing,"Opus 5.5 ... Read $0.20 / MTok Write $5 / MTok Input $4 / MTok Output $20 / MTok",
+md:claude-opus-5.5,pricing.api.cached_input,as-of 2026-12-13,,Read $0.20 / MTok,0.2,USD/MTok,USD,A,https://claude.com/pricing,(same row),Cache read; 5-minute TTL
+md:claude-opus-5.5,pricing.api.output,as-of 2026-12-13,,$20 / MTok,20,USD/MTok,USD,A,https://claude.com/pricing,(same row),
+md:claude-sonnet-5.5,pricing.api.input,as-of 2026-12-13,,$2 / MTok,2,USD/MTok,USD,A,https://claude.com/pricing,"Sonnet 5.5 ... Read $0.10 / MTok Write $2.50 / MTok Input $2 / MTok Output $10 / MTok",
+md:claude-sonnet-5.5,pricing.api.cached_input,as-of 2026-12-13,,Read $0.10 / MTok,0.1,USD/MTok,USD,A,https://claude.com/pricing,(same row),Cache read; 5-minute TTL
+md:claude-sonnet-5.5,pricing.api.output,as-of 2026-12-13,,$10 / MTok,10,USD/MTok,USD,A,https://claude.com/pricing,(same row),
+co:openai,funding.round,2024-10,2024-10-02,$6.6B at $157B post-money,6600000000,USD,USD,A,https://openai.com/index/scale-the-benefits-of-ai,"We've raised $6.6B in new funding at a $157B post-money valuation",Valuation 157000000000 USD; investors not named on page
+co:openai,funding.credit_facility,2024-10,2024-10-03,$4 billion credit facility,4000000000,USD,USD,A,https://openai.com/index/new-credit-facility-enhances-financial-flexibility,"we have established a new $4 billion credit facility with JPMorgan Chase, Citi, Goldman Sachs, Morgan Stanley, Santander, Wells Fargo, SMBC, UBS, and HSBC",Debt facility not equity
+co:openai,funding.round,2025-03,2025-03-31,$40 billion at $300 billion post-money,40000000000,USD,USD,A,https://openai.com/index/march-funding-updates,"Today we're announcing new funding—$40 billion at a $300 billion post-money valuation",Valuation 300000000000 USD
+co:openai,structure.recapitalization,2025-10,2025-10-28,Foundation 26% (~$130B); Microsoft ~27%,,,USD,A,https://openai.com/our-structure/,"the OpenAI Foundation holds a 26% equity stake in OpenAI Group, worth approximately $130B ... Microsoft holds roughly 27%",Implied valuation not stated directly; page undated
