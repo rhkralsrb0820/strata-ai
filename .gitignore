@@ -4,3 +4,4 @@ __pycache__/
 node_modules/
 .next/
 *.db
+data/raw/github/issues.jsonl

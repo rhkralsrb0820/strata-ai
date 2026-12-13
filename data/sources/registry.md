@@ -26,3 +26,12 @@
 | Codex CLI | ✅ 0.177.3 (2026-12-13 업데이트), ChatGPT 계정 인증 |
 | GPT-6.3 Astra | ✅ 0.177.3 업데이트 후 실행 확인. 이전(0.169.0) 서버 응답 "The 'gpt-6.3-astra' model is not supported when using Codex with a ChatGPT account." (CLI 0.169.0, 카탈로그에 모델 없음. 최신 0.177.3에서 기본 카탈로그 추가됨 → 업데이트로 해결) |
 | GPT-6.2 Astra | ✅ 실행 확인 (Codex 기본 설정 모델) |
+
+## Day 3 수집 결과 (2026-12-13)
+
+| 데이터 | 결과 | 비고 |
+|---|---|---|
+| VS Code 이슈 표본 | 120건 = 제품 2 × 월 3 × 20건 (시드 20261213 무작위) | 모집단: Codex 184/308/144, Claude Code 570/452/344. 봇 0건 |
+| 상태 | open 63 · closed 57 · 중복 표시 10 | 중복 = `state_reason=duplicate` 또는 duplicate 라벨 |
+| 개인정보 | 작성자 미저장, 이메일·키·사용자 경로·IP·@멘션 마스킹. 잔존 검사 0건 | 원문(`issues.jsonl`)은 **공개 repo에 올리지 않음** — 제3자 게시물 재배포 회피, 수집기로 재생성 |
+| 릴리스 (정식만) | Codex 38 · Claude Code 68 | 프리릴리스(Codex 알파 248건) 제외 |
