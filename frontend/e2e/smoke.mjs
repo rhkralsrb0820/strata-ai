@@ -63,15 +63,35 @@ await page.waitForFunction((b) => {
   return h && Number(h.textContent.match(/\((\d+)\)/)[1]) === b - 1;
 }, before);
 
+// Customer Voice HITL: correct one issue (change severity) -> moves from 미검토 to PM 수정
+await page.goto(BASE + "/customer-voice");
+const tabCount = async (label) => Number((await page.getByRole("link", { name: label }).textContent()).match(/(\d+)$/)[1]);
+const unrev = await tabCount("미검토"), corr = await tabCount("PM 수정");
+const first = page.locator("li[data-issue]").first();
+const id = await first.getAttribute("data-issue");
+const sev = first.locator("select[name=severity]");
+const cur = await sev.inputValue();
+await sev.selectOption(cur === "1" ? "2" : "1");
+await first.locator("select[name=category]").selectOption("ui_ux");
+await first.getByRole("button", { name: /저장/ }).click();
+await page.waitForFunction(([u, i]) => !document.querySelector(`li[data-issue="${i}"]`) &&
+  [...document.querySelectorAll("nav a")].some((a) => a.textContent.startsWith("미검토") && a.textContent.endsWith(String(u - 1))), [unrev, id]);
+assert.equal(await tabCount("PM 수정"), corr + 1);
+if (SHOTS) await page.screenshot({ path: `${SHOTS}/customer-voice-light.png` });
+
 // Mobile: no horizontal page scroll, menu toggles
 const m = await browser.newPage({ viewport: { width: 375, height: 800 } });
 await m.goto(BASE + "/data-sources");
 await m.getByText("실패 0").waitFor();
 assert.ok(await m.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), "no horizontal scroll");
+await m.goto(BASE + "/customer-voice");
+await m.locator("li[data-issue]").first().waitFor();
+assert.ok(await m.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), "no horizontal scroll (customer-voice)");
+await m.goto(BASE + "/data-sources");
 await m.getByRole("button", { name: "메뉴" }).click();
 await m.getByRole("link", { name: /기회 분석/ }).waitFor();
 if (SHOTS) await m.screenshot({ path: `${SHOTS}/data-sources-mobile.png`, fullPage: true });
 
 await browser.close();
 assert.deepEqual(errors, [], "console errors");
-console.log("smoke OK:", ROUTES.length, "routes, filters, theme, HITL, mobile");
+console.log("smoke OK:", ROUTES.length, "routes, filters, theme, HITL x2, mobile");

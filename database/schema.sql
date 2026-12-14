@@ -80,6 +80,9 @@ CREATE TABLE feedback (
   category_ai     TEXT,
   severity_ai     INTEGER CHECK (severity_ai BETWEEN 1 AND 4),
   hypothesis_ai   TEXT,                      -- JSON array of hypothesis ids
+  evidence_ai     TEXT,                      -- verbatim quote from title/body (checked on import)
+  confidence_ai   TEXT,
+  rationale_ai    TEXT,
   category_human  TEXT,
   severity_human  INTEGER CHECK (severity_human BETWEEN 1 AND 4),
   review_status   TEXT NOT NULL DEFAULT 'unreviewed' CHECK (review_status IN ('unreviewed','confirmed','corrected','excluded')),

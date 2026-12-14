@@ -3,7 +3,7 @@ export const NAV = [
   { href: "/", no: "01", ko: "경영진 개요", en: "Executive Overview", day: 12 },
   { href: "/companies", no: "02", ko: "기업 탐색", en: "Company Explorer", day: null },
   { href: "/competitive", no: "03", ko: "경쟁 인텔리전스", en: "Competitive Intelligence", day: 6 },
-  { href: "/customer-voice", no: "04", ko: "고객의 목소리", en: "Customer Voice", day: 8 },
+  { href: "/customer-voice", no: "04", ko: "고객의 목소리", en: "Customer Voice", day: 7 },
   { href: "/models", no: "05", ko: "AI 모델 평가", en: "AI Model Evaluation", day: 9 },
   { href: "/financial", no: "06", ko: "재무 인텔리전스", en: "Financial Intelligence", day: 10 },
   { href: "/trends", no: "07", ko: "기술 트렌드", en: "Technology Trends", day: 10 },
