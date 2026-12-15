@@ -1,0 +1,23 @@
+{
+  "id": "strataWF02iss001",
+  "name": "WF02 GitHub 이슈 갱신 (STRATA AI)",
+  "active": false,
+  "settings": { "executionOrder": "v1" },
+  "nodes": [
+    { "id": "b2000000-0000-4000-8000-000000000001", "name": "수동 실행", "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 0], "parameters": {} },
+    { "id": "b2000000-0000-4000-8000-000000000002", "name": "매주 월요일 09시", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.2, "position": [0, 200],
+      "parameters": { "rule": { "interval": [ { "field": "weeks", "triggerAtDay": [1], "triggerAtHour": 9 } ] } } },
+    { "id": "b2000000-0000-4000-8000-000000000003", "name": "이슈 수집 (표본·마스킹)", "type": "n8n-nodes-base.executeCommand", "typeVersion": 1, "position": [260, 100],
+      "parameters": { "command": "cd /d \"%STRATA_HOME%\" && python automation\\python\\collect_github.py issues" } },
+    { "id": "b2000000-0000-4000-8000-000000000004", "name": "Codex 입력 내보내기", "type": "n8n-nodes-base.executeCommand", "typeVersion": 1, "position": [520, 100],
+      "parameters": { "command": "cd /d \"%STRATA_HOME%\" && python automation\\python\\classify.py export" } },
+    { "id": "b2000000-0000-4000-8000-000000000005", "name": "결과 요약", "type": "n8n-nodes-base.code", "typeVersion": 2, "position": [780, 100],
+      "parameters": { "jsCode": "// Summarise collector + export output. Classification itself stays a Codex task (T-001) with PM review.\nconst collect = $('이슈 수집 (표본·마스킹)').first().json;\nconst exp = $input.first().json;\nif (collect.exitCode || exp.exitCode) throw new Error('step failed: ' + (collect.stderr || exp.stderr));\nreturn [{ json: { cells: collect.stdout.trim().split(/\\r?\\n/), export: exp.stdout.trim(), next: 'Codex T-001 재분류 후 classify.py import → /customer-voice에서 PM 검토' } }];" } }
+  ],
+  "connections": {
+    "수동 실행": { "main": [ [ { "node": "이슈 수집 (표본·마스킹)", "type": "main", "index": 0 } ] ] },
+    "매주 월요일 09시": { "main": [ [ { "node": "이슈 수집 (표본·마스킹)", "type": "main", "index": 0 } ] ] },
+    "이슈 수집 (표본·마스킹)": { "main": [ [ { "node": "Codex 입력 내보내기", "type": "main", "index": 0 } ] ] },
+    "Codex 입력 내보내기": { "main": [ [ { "node": "결과 요약", "type": "main", "index": 0 } ] ] }
+  }
+}

@@ -24,13 +24,15 @@ export default function Chart({ option, height = 280, label, fileName }: {
         color: [v("--accent"), v("--warn"), v("--good"), v("--bad")],
         textStyle: { color: v("--ink"), fontFamily: "inherit" },
         backgroundColor: "transparent",
-        ...option,
+        // server-built options may use "var(--token)" colors; resolve them against the current theme
+        ...(JSON.parse(JSON.stringify(option).replace(/var\((--[\w-]+)\)/g, (_, k: string) => v(k))) as echarts.EChartsOption),
       }, true);
       // axis/legend text follow the theme
       c.setOption({
         legend: { textStyle: { color: v("--muted") } },
         xAxis: { axisLabel: { color: v("--muted") }, axisLine: { lineStyle: { color: v("--line") } }, splitLine: { lineStyle: { color: v("--line") } } },
         yAxis: { axisLabel: { color: v("--muted") }, axisLine: { lineStyle: { color: v("--line") } }, splitLine: { lineStyle: { color: v("--line") } } },
+        ...(option.visualMap ? { visualMap: { inRange: { color: [v("--sunken"), v("--accent")] }, textStyle: { color: v("--muted") } } } : {}),
       });
     };
     paint();

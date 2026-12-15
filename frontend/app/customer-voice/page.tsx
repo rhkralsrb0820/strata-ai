@@ -1,4 +1,6 @@
 import { Suspense } from "react";
+import type { EChartsOption } from "echarts";
+import Chart from "@/components/Chart";
 import { query } from "@/lib/db";
 import { CATEGORY, REVIEW, SEVERITY } from "@/lib/taxonomy";
 import { Empty, EvidenceBadge, Panel, PageHeader, Skeleton, fmt } from "@/components/ui";
@@ -66,6 +68,8 @@ async function Content({ searchParams }: { searchParams: Promise<SP> }) {
         <Stat label="분류 실행" value={run.status} note={`${run.model} · ${run.run_at.slice(0, 10)}`} />
       </div>
 
+      <Charts issues={issues} />
+
       <Panel title="분류 검토 (HITL)"
         meta={{ source: "GitHub 공개 이슈 (openai/codex, anthropics/claude-code)", sample: "제품×월 층화 무작위 20건씩", method: "Codex gpt-6.3-astra 분류(T-001) → 인용문 원문 대조 후 import → PM 확인·수정 → change_log 기록", limits: "공개 이슈 수 ≠ 고객 발생률, 댓글 수 ≠ 영향 고객 수. 두 저장소 라벨 체계 다름" }}>
         <nav className="mb-4 flex flex-wrap gap-1 text-xs">
@@ -83,6 +87,84 @@ async function Content({ searchParams }: { searchParams: Promise<SP> }) {
         )}
       </Panel>
     </div>
+  );
+}
+
+const META_BASE = {
+  period: "2026-09-01 ~ 2026-11-30 (생성일)", source: "GitHub 공개 이슈 · Codex gpt-6.3-astra 분류(T-001)",
+  limits: "공개 이슈 수 ≠ 고객 발생률 · 표본은 제품당 60건 층화 무작위 · 두 저장소 라벨 체계 다름",
+};
+
+/** Customer Voice charts. Label = PM's correction if any, else Codex's; excluded and unclassified issues are left out. */
+function Charts({ issues }: { issues: Issue[] }) {
+  const rows = issues.filter((i) => i.review_status !== "excluded")
+    .map((i) => ({ product: i.product, cat: i.category_human ?? i.category_ai, sev: i.severity_human ?? i.severity_ai }))
+    .filter((r): r is { product: string; cat: string; sev: number } => !!r.cat && !!r.sev);
+  if (!rows.length) return null;
+  const reviewed = issues.filter((i) => i.review_status === "confirmed" || i.review_status === "corrected").length;
+  const method = `카테고리·심각도 = PM 수정값 우선, 없으면 AI 판정 (PM 검토 ${reviewed}/${issues.length}건) · 제외·미분류 ${issues.length - rows.length}건 빠짐`;
+  const products = [...new Set(rows.map((r) => r.product))].sort();
+  const byCat = Object.keys(CATEGORY).map((k) => ({ k, n: rows.filter((r) => r.cat === k).length }))
+    .filter((c) => c.n).sort((a, b) => b.n - a.n);
+  let cum = 0;
+  const cumPct = byCat.map((c) => Math.round(((cum += c.n) / rows.length) * 1000) / 10);
+
+  const pareto: EChartsOption = {
+    tooltip: { trigger: "axis" },
+    legend: { top: 0 },
+    grid: { left: 40, right: 44, top: 32, bottom: 72 },
+    xAxis: { type: "category", data: byCat.map((c) => CATEGORY[c.k]), axisLabel: { interval: 0, rotate: 35, fontSize: 10 } },
+    yAxis: [{ type: "value", name: "건", minInterval: 1 }, { type: "value", name: "누적 %", max: 100, splitLine: { show: false } }],
+    series: [
+      { name: "이슈 수", type: "bar", data: byCat.map((c) => c.n), label: { show: true, position: "top", fontSize: 10, color: "var(--muted)", textBorderWidth: 0 } },
+      { name: "누적 비율(%)", type: "line", yAxisIndex: 1, data: cumPct, symbolSize: 5 },
+    ],
+  };
+
+  // Heatmap: share of each product's classified sample (products have equal sample sizes by design, but shares stay comparable under filters)
+  const cats = [...byCat].reverse().map((c) => c.k);
+  const total = (p: string) => rows.filter((r) => r.product === p).length;
+  const cells = products.flatMap((p, x) => cats.map((k, y) => {
+    const n = rows.filter((r) => r.product === p && r.cat === k).length;
+    return { name: `${p} · ${CATEGORY[k]}`, value: [x, y, n, Math.round((n / total(p)) * 1000) / 10] };
+  }));
+  const heat: EChartsOption = {
+    tooltip: { formatter: "{b}<br/>{@[2]}건 ({@[3]}%)" },
+    grid: { left: 130, right: 16, top: 8, bottom: 56 },
+    xAxis: { type: "category", data: products, splitArea: { show: true } },
+    yAxis: { type: "category", data: cats.map((k) => CATEGORY[k]), axisLabel: { fontSize: 10 } },
+    visualMap: { dimension: 3, min: 0, max: Math.max(...cells.map((c) => c.value[3]), 1), calculable: false, orient: "horizontal", left: "center", bottom: 0, itemHeight: 120, text: ["높음", "낮음"] },
+    series: [{ type: "heatmap", data: cells, label: { show: true, fontSize: 10, formatter: "{@[2]}", color: "var(--ink)", textBorderWidth: 0 } }],
+  };
+
+  const sev: EChartsOption = {
+    tooltip: { trigger: "axis", axisPointer: { type: "shadow" } },
+    legend: { top: 0 },
+    grid: { left: 90, right: 16, top: 32, bottom: 24 },
+    xAxis: { type: "value", name: "건", minInterval: 1 },
+    yAxis: { type: "category", data: products },
+    series: [4, 3, 2, 1].map((s) => ({ name: SEVERITY[s], type: "bar" as const, stack: "sev",
+      itemStyle: { color: { 4: "var(--bad)", 3: "var(--warn)", 2: "var(--accent)", 1: "var(--muted)" }[s] },
+      data: products.map((p) => rows.filter((r) => r.product === p && r.sev === s).length) })),
+  };
+
+  return (
+    <>
+      <Panel title="고객 문제 Pareto — 카테고리별 이슈 수"
+        meta={{ ...META_BASE, unit: "건 · 누적 %", sample: `${rows.length}건`, method }}>
+        <Chart option={pareto} height={320} label="문제 카테고리별 이슈 수와 누적 비율" fileName="customer-voice-pareto" />
+      </Panel>
+      <div className="grid gap-6 lg:grid-cols-2">
+        <Panel title="카테고리 × 제품 히트맵"
+          meta={{ ...META_BASE, unit: "칸 숫자 = 건, 색 = 제품 표본 내 비율(%)", sample: products.map((p) => `${p} ${total(p)}건`).join(" · "), method }}>
+          <Chart option={heat} height={340} label="제품별 문제 카테고리 분포 히트맵" fileName="customer-voice-heatmap" />
+        </Panel>
+        <Panel title="심각도 분포 — 제품별"
+          meta={{ ...META_BASE, unit: "건", sample: `${rows.length}건`, method: `${method} · 심각도 4 = 사용 불가·데이터 손실` }}>
+          <Chart option={sev} height={340} label="제품별 심각도 분포 누적 막대" fileName="customer-voice-severity" />
+        </Panel>
+      </div>
+    </>
   );
 }
 

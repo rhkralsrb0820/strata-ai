@@ -136,15 +136,16 @@ def collect_releases(tok, con, now):
     RAW.mkdir(parents=True, exist_ok=True)
     (RAW / "releases.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     src = {"pr:codex": "gh-codex", "pr:claude-code": "gh-claude-code"}
+    new = 0
     for r in rows:
-        con.execute("""
+        new += con.execute("""
             INSERT INTO record (entity_id, category, source_id, source_url, published_at, collected_at,
                                 original_value, evidence_class, layer, confidence, methodology)
             SELECT ?, 'release', ?, ?, ?, ?, ?, 'A', 'raw', 'high', 'GitHub Releases API, stable only (prerelease excluded)'
             WHERE NOT EXISTS (SELECT 1 FROM record WHERE category='release' AND source_url=?)""",
-            (r["entity_id"], src[r["entity_id"]], r["url"], r["published_at"], now, r["tag"], r["url"]))
+            (r["entity_id"], src[r["entity_id"]], r["url"], r["published_at"], now, r["tag"], r["url"])).rowcount
     con.commit()
-    return {pid: sum(r["entity_id"] == pid for r in rows) for pid in PRODUCTS}
+    return {**{pid: sum(r["entity_id"] == pid for r in rows) for pid in PRODUCTS}, "new": new}
 
 
 if __name__ == "__main__":

@@ -65,6 +65,8 @@ await page.waitForFunction((b) => {
 
 // Customer Voice HITL: correct one issue (change severity) -> moves from 미검토 to PM 수정
 await page.goto(BASE + "/customer-voice");
+await page.waitForFunction(() => document.querySelectorAll("canvas").length >= 3); // Pareto, heatmap, severity
+if (SHOTS) await page.screenshot({ path: `${SHOTS}/customer-voice-charts.png`, fullPage: false });
 const tabCount = async (label) => Number((await page.getByRole("link", { name: label }).textContent()).match(/(\d+)$/)[1]);
 const unrev = await tabCount("미검토"), corr = await tabCount("PM 수정");
 const first = page.locator("li[data-issue]").first();
